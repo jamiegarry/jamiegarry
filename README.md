@@ -1,4 +1,4 @@
-# Jamie Garry's personal Github and portfolio | Ex-TikTok Trust & Safety
+## Jamie Garry's personal Github and portfolio | Ex-TikTok Trust & Safety
 # Current projects
 ## Nashville Guitar Finder
 A vibe coded data engineering portfolio project and personal tool. Search brick and mortar boutique Nashville guitar inventory with an LLM chat. Architectural details in notes and readme.
